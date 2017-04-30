@@ -1,4 +1,4 @@
-## Manual
+### Manual
 
 Drag the Sources folder into your project. [Download](https://github.com/keshavvishwkarma/KVConstraintKit)
 
